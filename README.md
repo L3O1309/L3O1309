@@ -53,4 +53,3 @@ Jogo de terminal desenvolvido em grupo com C. O projeto propõe explorar um labi
 ## Onde me encontrar
 
 - [LinkedIn](https://www.linkedin.com/in/leonardosantos2008/)
-- [GitHub](https://github.com/L3O1309)

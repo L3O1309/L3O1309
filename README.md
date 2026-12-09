@@ -1,20 +1,22 @@
 ![Entrada pixel art do templo de Poseidon](assets/poseidon-temple.svg)
 
 # Olá! Eu sou Leonardo 👋
-🎓 Estudante de Engenharia de Software  
-💻 Aprendendo e criando projetos com Python, C, C++, HTML, CSS e JavaScript  
+
+🎓 Estudante de Engenharia de Software
+
+💻 Aprendendo e criando projetos com Python, C, C++, HTML, CSS e JavaScript
+
 🌱 Interesso-me por tecnologia, sustentabilidade e soluções para problemas reais
 
 > Curiosidade de semideus, disciplina de engenheiro — aprendendo uma linha de código por vez.
 
+## Uma missão no mar
 
-![Animação pixel art de Percy conduzindo uma onda](assets/percy-wave.svg)
+![Animação pixel art de Percy conduzindo uma onda](assets/percy-wave.png)
 
 ## Sobre mim
 
-Sou estudante de Engenharia de Software e uso projetos acadêmicos e pessoais para praticar programação, explorar ferramentas e aprender continuamente.
-
-Tenho interesse em sustentabilidade, tecnologia aplicada ao campo, robótica e desenvolvimento de sistemas.
+Sou estudante de Engenharia de Software e uso projetos acadêmicos e pessoais para praticar programação, explorar ferramentas e aprender continuamente. Tenho interesse em sustentabilidade, tecnologia aplicada ao campo, robótica e desenvolvimento de sistemas.
 
 ## Tecnologias que venho explorando
 

@@ -1,15 +1,15 @@
-![Banner de Leonardo no Acampamento Meio-Sangue](assets/codex-clipboard-9128a94e-2481-4ea2-9801-c57088a67540.png)
+![Entrada pixel art do templo de Poseidon](assets/poseidon-temple.svg)
 
 # Olá! Eu sou Leonardo 👋
 🎓 Estudante de Engenharia de Software  
 💻 Aprendendo e criando projetos com Python, C, C++, HTML, CSS e JavaScript  
 🌱 Interesso-me por tecnologia, sustentabilidade e soluções para problemas reais
 
-> Toda jornada começa com um primeiro passo — até as missões no Acampamento Meio-Sangue. ⚡
+> Curiosidade de semideus, disciplina de engenheiro — aprendendo uma linha de código por vez.
 
-## Uma visita ao Acampamento Meio-Sangue
+## Uma missão no mar
 
-![Sprites originais inspirados em Percy Jackson: Percy, Annabeth, Grover e Nico](assets/pjo-campers.svg/pjo-campers.svg)
+![Animação pixel art de Percy conduzindo uma onda](assets/percy-wave.svg)
 
 ## Sobre mim
 

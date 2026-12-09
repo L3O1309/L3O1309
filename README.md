@@ -1,3 +1,5 @@
+![Banner de Leonardo no Acampamento Meio-Sangue](assets/codex-clipboard-9128a94e-2481-4ea2-9801-c57088a67540.png)
+
 # Olá! Eu sou Leonardo 👋
 🎓 Estudante de Engenharia de Software  
 💻 Aprendendo e criando projetos com Python, C, C++, HTML, CSS e JavaScript  

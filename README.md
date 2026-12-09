@@ -8,9 +8,8 @@
 
 🌱 Interesso-me por tecnologia, sustentabilidade e soluções para problemas reais
 
-> Curiosidade de semideus, disciplina de engenheiro — aprendendo uma linha de código por vez.
+> Mente de engenheiro e força de meio-sangue — aprendendo aos poucos.
 
-## Uma missão no mar
 
 ![Animação pixel art de Percy conduzindo uma onda](assets/percy-wave-preview.png)
 

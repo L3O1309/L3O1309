@@ -1,4 +1,4 @@
-![Entrada pixel art do templo de Poseidon](assets/poseidon-temple.svg)
+![Entrada pixel art do templo de Poseidon](assets/banner-git.webp)
 
 # Olá! Eu sou Leonardo 👋
 

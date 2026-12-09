@@ -12,7 +12,7 @@
 
 ## Uma missão no mar
 
-![Animação pixel art de Percy conduzindo uma onda](assets/percy-wave)
+![Animação pixel art de Percy conduzindo uma onda](assets/percy-wave.png)
 
 ## Sobre mim
 

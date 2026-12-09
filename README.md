@@ -7,7 +7,6 @@
 
 > Curiosidade de semideus, disciplina de engenheiro — aprendendo uma linha de código por vez.
 
-## Uma missão no mar
 
 ![Animação pixel art de Percy conduzindo uma onda](assets/percy-wave.svg)
 
